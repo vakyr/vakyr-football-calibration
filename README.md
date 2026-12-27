@@ -63,8 +63,10 @@ BTTS — yes
 ## Known weaknesses (we publish them on purpose)
 
 - **Goals were under-forecast** in this period: Over 2.5 ran 4–9 points below what happened, Over 3.5 by up to 12. A
-  multiplicative correction on expected goals was switched on on 18 November 2026; later months will show whether it
-  closed the gap.
+  multiplicative correction on expected goals was switched on on 18 November 2026. First check after it, on the last
+  estimate before kick-off (19 November – 26 December 2026, 13,290 matches, not yet in the files above): Over 2.5 said
+  57.0%, happened 54.4%; Over 3.5 said 35.2%, happened 33.3%. The gap closed and turned into a small over-forecast of
+  2–3 points, which we keep measuring.
 - **Draws** are slightly over-forecast in the 30–40% bin (32% said, 28% happened).
 - **August 2026 is excluded.** A pipeline bug (15 July – 1 August 2026) distorted probabilities, and its tail still
   affected early-August matches (e.g. home wins said 80–90% came in 54% of the time). Measuring from 1 September keeps
